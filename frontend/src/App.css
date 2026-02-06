@@ -1,0 +1,11 @@
+:root { --postal-blue: #0047BA; --white: #FFFFFF; --light-gray: #F5F7FA; --border: #E5E5E5; }
+* { box-sizing: border-box; }
+body { background: var(--light-gray); font-family: 'Inter', sans-serif; }
+
+.btn-primary { background: var(--postal-blue); color: white; padding: 12px; border: none; border-radius: 6px; cursor: pointer; width: 100%; font-weight: 600; }
+.input-field { width: 100%; padding: 12px; border: 1px solid var(--border); border-radius: 6px; margin-bottom: 10px; }
+
+/* Auth Layout */
+.auth-container { display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 20px; }
+.auth-box { background: var(--white); padding: 2.5rem; border-radius: 12px; border: 1px solid var(--border); width: 100%; max-width: 400px; display: flex; flex-direction: column; }
+.auth-title { text-align: center; color: var(--postal-blue); margin-bottom: 1.5rem; }

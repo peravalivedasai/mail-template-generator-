@@ -1,0 +1,123 @@
+/* Container for the conversation */
+.chat-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem; /* Space between User and AI */
+  padding-bottom: 2rem;
+}
+
+/* Common Row Styles */
+.message-row {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+/* AVATARS */
+.avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.8rem;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.user-avatar {
+  background-color: #555;
+  color: white;
+}
+
+.ai-avatar {
+  background-color: #10a37f; /* ChatGPT Green */
+  color: white;
+}
+
+/* BUBBLES */
+.bubble {
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  line-height: 1.6;
+  font-size: 1rem;
+  position: relative;
+  max-width: 85%;
+}
+
+/* --- USER MESSAGE STYLES --- */
+.user-row {
+  flex-direction: row-reverse; /* Put avatar on right */
+}
+
+.user-bubble {
+  background-color: #f4f4f4; /* Light Gray for User */
+  color: #333;
+  border-top-right-radius: 2px; /* Slight distinct shape */
+}
+
+/* --- AI RESPONSE STYLES --- */
+.ai-row {
+  flex-direction: row; /* Avatar on left */
+}
+
+.ai-bubble {
+  background-color: transparent; /* Transparent like ChatGPT */
+  color: #111;
+  width: 100%;
+  padding-left: 0; /* Align with text, not bubble padding */
+}
+
+/* The actual email body inside the AI response */
+.email-content {
+  background: white;
+  border: 1px solid #e5e5e5;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  margin-top: 10px;
+  font-family: 'Arial', sans-serif; /* Clean email font */
+}
+
+/* Tone Badge */
+.tone-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #666;
+  background: #eee;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+/* Action Buttons */
+.ai-actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.action-btn {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #444;
+}
+
+.action-btn:hover {
+  background: #f9f9f9;
+  border-color: #bbb;
+}

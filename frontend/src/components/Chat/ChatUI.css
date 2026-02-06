@@ -1,0 +1,212 @@
+.chat-layout {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+/* SIDEBAR STYLES */
+.sidebar {
+  width: 260px;
+  background: white;
+  border-right: 1px solid #ddd;
+  display: flex;
+  flex-direction: column; /* Stacks items vertically */
+  flex-shrink: 0;
+}
+
+.sidebar-top {
+  padding: 1rem;
+}
+
+.new-chat-btn {
+  width: 100%;
+  padding: 12px;
+  background: var(--postal-blue); /* Uses your blue var */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.history-list {
+  flex: 1; /* Takes up all available middle space */
+  overflow-y: auto; /* Scroll only this part */
+  padding: 0 1rem;
+}
+
+.history-item {
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+  color: #444;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: background 0.2s;
+}
+
+.history-item:hover {
+  background: #f5f7fa;
+}
+
+/* LOGOUT BUTTON AREA */
+.sidebar-footer {
+  padding: 1rem;
+  border-top: 1px solid #eee;
+}
+
+.logout-btn {
+  width: 100%;
+  padding: 10px;
+  background: white;
+  border: 1px solid #ffcccc;
+  color: #d32f2f;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.logout-btn:hover {
+  background: #ffebee;
+  border-color: #d32f2f;
+}
+
+/* MAIN CONTENT */
+
+/* ... Sidebar styles stay the same ... */
+
+/* MAIN CONTENT AREA */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #F5F7FA; /* Light Gray Background for the whole right side */
+  position: relative;
+  height: 100vh; /* Force full height */
+  overflow: hidden; /* Prevent double scrollbars */
+}
+
+/* SCROLLABLE AREA WHERE THE CARD LIVES */
+.content-area {
+  flex: 1;
+  padding: 2rem;
+  overflow-y: auto; /* Allow scrolling if email is long */
+  display: flex;
+  justify-content: center; /* Horizontally center the card */
+  align-items: flex-start; /* Start from top (don't force vertical center) */
+}
+
+/* WELCOME SCREEN TEXT */
+.welcome-screen {
+  text-align: center;
+  margin-top: 10vh; /* Push it down a bit */
+  color: #666;
+}
+
+.welcome-screen h1 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+/* PROMPT BAR AT THE BOTTOM */
+.prompt-container {
+  padding: 20px 40px;
+  background: #F5F7FA; /* Match background so it blends in */
+  border-top: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: center;
+}
+
+.input-wrapper {
+  display: flex;
+  align-items: center; /* Center items vertically */
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  width: 100%;
+  max-width: 800px;
+  min-height: 50px;
+}
+
+/* PROMPT BAR */
+
+
+.tone-select {
+  background: #f8f9fa;
+  border: none;
+  border-right: 1px solid #eee;
+  padding: 0 15px;
+  font-size: 0.9rem;
+  color: #333;
+  cursor: pointer;
+  outline: none;
+}
+textarea {
+  flex: 1;
+  border: none;
+  padding: 15px;
+  outline: none;
+  font-family: inherit;
+  font-size: 1rem;
+  
+  /* --- FIX: Allow resizing & Auto-grow logic --- */
+  resize: vertical;  /* Allows you to drag the corner to stretch it */
+  min-height: 54px;  /* Starting height */
+  max-height: 200px; /* Maximum height before scrolling starts */
+  overflow-y: auto;  /* Scrollbar only if it gets huge */
+  line-height: 1.5;
+}
+.send-btn {
+  background: transparent;
+  border: none;
+  color: var(--postal-blue);
+  font-size: 1.2rem;
+  padding: 0 20px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.send-btn:hover {
+  transform: scale(1.1);
+}
+
+.send-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+/* Search Box Styles */
+.search-box {
+  margin-bottom: 10px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  background-color: #f9f9f9;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.search-box input:focus {
+  border-color: var(--postal-blue); /* Uses your blue color */
+  background-color: white;
+  box-shadow: 0 0 0 2px rgba(0, 71, 186, 0.1);
+}
+
+.no-results {
+  text-align: center;
+  color: #999;
+  font-size: 0.8rem;
+  margin-top: 1rem;
+}
